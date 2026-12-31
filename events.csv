@@ -1,0 +1,15 @@
+id,time,source,kind,user,device,session,detail
+E01,2026-03-03T07:01:00Z,identity,failure,elin,WS-04,,Incorrect password
+E02,2026-03-03T07:01:09Z,identity,failure,noor,WS-17,,Incorrect password
+E03,2026-03-03T07:01:30Z,identity,failure,elin,WS-04,,Incorrect password
+E04,2026-03-03T07:02:00Z,identity,failure,noor,WS-17,,Incorrect password
+E05,2026-03-03T07:02:11Z,identity,failure,elin,WS-04,,Incorrect password
+E06,2026-03-03T07:02:20Z,helpdesk,reset,elin,WS-04,,HD-218 approved reset recorded
+E07,2026-03-03T07:03:00Z,identity,success,elin,WS-04,S71,Interactive login
+E09,2026-03-03T07:04:30Z,identity,success,noor,WS-17,S72,Interactive login
+E08,2026-03-03T08:03:45+01:00,identity,failure,noor,WS-17,,Incorrect password
+E10,2026-03-03T07:06:10Z,endpoint,alert,noor,WS-17,S72,Endpoint protection blocked an untrusted file
+E10,2026-03-03T07:06:10Z,endpoint,alert,noor,WS-17,S72,Endpoint protection blocked an untrusted file
+E11,2026-03-03T07:06:30Z,identity,failure,kim,WS-20,,Incorrect password
+E12,2026-03-03T07:08:00Z,identity,success,kim,WS-20,S73,Interactive login
+E13,2026-03-03T07:09:10Z,endpoint,alert,alex,WS-21,S74,Potentially unwanted software quarantined
